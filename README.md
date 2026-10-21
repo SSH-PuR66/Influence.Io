@@ -1,5 +1,11 @@
 # Influence.io
 
+**Created and maintained by [Sergio Rodriguez (SSH-PuR66)](https://github.com/SSH-PuR66).**
+
+**Follow the creator workflow across the service boundary.** The React interface lives in [`client/`](client/); the Express/TypeScript API lives in [`server/`](server/). The useful review path is the [client manifest](client/package.json), [server manifest](server/package.json), and [service wiring](docker-compose.yml).
+
+This is an application prototype with external billing, model, mail, and database dependencies. The source documents its integration paths; it does not establish customer adoption or business results.
+
 > The Creator Command Center — AI-powered thread generation, social media analytics, and subscriber community management for content creators.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue)
